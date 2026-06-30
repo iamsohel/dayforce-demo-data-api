@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "XRefCode": "JOB-SE",
+      "ShortName": "Software Engineer",
+      "LongName": "Software Engineer"
+    },
+    {
+      "XRefCode": "JOB-HRM",
+      "ShortName": "HR Manager",
+      "LongName": "Human Resources Manager"
+    },
+    {
+      "XRefCode": "JOB-ACC",
+      "ShortName": "Accountant",
+      "LongName": "Staff Accountant"
+    },
+    {
+      "XRefCode": "JOB-OPS",
+      "ShortName": "Operations Lead",
+      "LongName": "Operations Team Lead"
+    },
+    {
+      "XRefCode": "JOB-MKT",
+      "ShortName": "Marketing Specialist",
+      "LongName": "Marketing Specialist"
+    },
+    {
+      "XRefCode": "JOB-DIR",
+      "ShortName": "Director",
+      "LongName": "Department Director"
+    }
+  ]
+}

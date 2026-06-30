@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "XRefCode": "DEPT-HR",
+      "ShortName": "Human Resources",
+      "LongName": "Human Resources Department"
+    },
+    {
+      "XRefCode": "DEPT-ENG",
+      "ShortName": "Engineering",
+      "LongName": "Engineering Department"
+    },
+    {
+      "XRefCode": "DEPT-FIN",
+      "ShortName": "Finance",
+      "LongName": "Finance Department"
+    },
+    {
+      "XRefCode": "DEPT-OPS",
+      "ShortName": "Operations",
+      "LongName": "Operations Department"
+    },
+    {
+      "XRefCode": "DEPT-MKT",
+      "ShortName": "Marketing",
+      "LongName": "Marketing Department"
+    }
+  ]
+}

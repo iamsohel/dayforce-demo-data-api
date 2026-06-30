@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "XRefCode": "LOC-NYC",
+      "ShortName": "New York",
+      "LongName": "Ixora New York Office",
+      "Address": {
+        "Address1": "100 Broadway",
+        "City": "New York",
+        "State": {
+          "XRefCode": "NY",
+          "ShortName": "NY"
+        },
+        "PostalCode": "10005",
+        "Country": {
+          "XRefCode": "US",
+          "ShortName": "United States"
+        }
+      }
+    },
+    {
+      "XRefCode": "LOC-SF",
+      "ShortName": "San Francisco",
+      "LongName": "Ixora San Francisco Office",
+      "Address": {
+        "Address1": "500 Market St",
+        "City": "San Francisco",
+        "State": {
+          "XRefCode": "CA",
+          "ShortName": "CA"
+        },
+        "PostalCode": "94105",
+        "Country": {
+          "XRefCode": "US",
+          "ShortName": "United States"
+        }
+      }
+    },
+    {
+      "XRefCode": "LOC-REMOTE",
+      "ShortName": "Remote",
+      "LongName": "Remote Work Location"
+    }
+  ]
+}

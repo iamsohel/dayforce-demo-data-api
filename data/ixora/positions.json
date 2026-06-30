@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "XRefCode": "POS-SE1",
+      "ShortName": "SE I",
+      "LongName": "Software Engineer I",
+      "Job": {
+        "XRefCode": "JOB-SE"
+      }
+    },
+    {
+      "XRefCode": "POS-SE2",
+      "ShortName": "SE II",
+      "LongName": "Software Engineer II",
+      "Job": {
+        "XRefCode": "JOB-SE"
+      }
+    },
+    {
+      "XRefCode": "POS-HRM",
+      "ShortName": "HR Mgr",
+      "LongName": "HR Manager",
+      "Job": {
+        "XRefCode": "JOB-HRM"
+      }
+    },
+    {
+      "XRefCode": "POS-ACC",
+      "ShortName": "Accountant",
+      "LongName": "Staff Accountant",
+      "Job": {
+        "XRefCode": "JOB-ACC"
+      }
+    },
+    {
+      "XRefCode": "POS-OPS",
+      "ShortName": "Ops Lead",
+      "LongName": "Operations Lead",
+      "Job": {
+        "XRefCode": "JOB-OPS"
+      }
+    },
+    {
+      "XRefCode": "POS-MKT",
+      "ShortName": "Mkt Spec",
+      "LongName": "Marketing Specialist",
+      "Job": {
+        "XRefCode": "JOB-MKT"
+      }
+    },
+    {
+      "XRefCode": "POS-DIR",
+      "ShortName": "Director",
+      "LongName": "Director",
+      "Job": {
+        "XRefCode": "JOB-DIR"
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "items": [
+    {
+      "XRefCode": "OU-HQ",
+      "ShortName": "Ixora HQ",
+      "LongName": "Ixora Headquarters",
+      "OrgUnitParents": {
+        "Items": []
+      },
+      "OrgUnitLegalEntities": {
+        "Items": [
+          {
+            "LegalEntity": {
+              "XRefCode": "LE-US",
+              "ShortName": "Ixora US",
+              "LongName": "Ixora Inc. USA"
+            },
+            "EffectiveStart": "2020-01-01T00:00:00"
+          }
+        ]
+      }
+    },
+    {
+      "XRefCode": "OU-ENG",
+      "ShortName": "Engineering",
+      "LongName": "Engineering Division",
+      "OrgUnitParents": {
+        "Items": [
+          {
+            "ParentOrgUnit": {
+              "XRefCode": "OU-HQ",
+              "ShortName": "Ixora HQ",
+              "LongName": "Ixora Headquarters"
+            },
+            "EffectiveStart": "2020-01-01T00:00:00"
+          }
+        ]
+      }
+    },
+    {
+      "XRefCode": "OU-HR",
+      "ShortName": "HR",
+      "LongName": "Human Resources Division",
+      "OrgUnitParents": {
+        "Items": [
+          {
+            "ParentOrgUnit": {
+              "XRefCode": "OU-HQ",
+              "ShortName": "Ixora HQ",
+              "LongName": "Ixora Headquarters"
+            },
+            "EffectiveStart": "2020-01-01T00:00:00"
+          }
+        ]
+      }
+    },
+    {
+      "XRefCode": "OU-FIN",
+      "ShortName": "Finance",
+      "LongName": "Finance Division",
+      "OrgUnitParents": {
+        "Items": [
+          {
+            "ParentOrgUnit": {
+              "XRefCode": "OU-HQ",
+              "ShortName": "Ixora HQ",
+              "LongName": "Ixora Headquarters"
+            },
+            "EffectiveStart": "2020-01-01T00:00:00"
+          }
+        ]
+      }
+    }
+  ]
+}

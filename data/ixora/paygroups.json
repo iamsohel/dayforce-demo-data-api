@@ -1,0 +1,14 @@
+{
+  "items": [
+    {
+      "XRefCode": "PG-BIWEEKLY",
+      "ShortName": "Bi-Weekly",
+      "LongName": "Bi-Weekly Pay Group"
+    },
+    {
+      "XRefCode": "PG-MONTHLY",
+      "ShortName": "Monthly",
+      "LongName": "Monthly Pay Group"
+    }
+  ]
+}
